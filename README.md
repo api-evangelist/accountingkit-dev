@@ -64,5 +64,200 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AccountingKit is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://accountingkit.dev
+AccountingKit provides a unified accounting API and MCP server that lets SaaS platforms and AI agents read and write data in their customers' accounting systems, including QuickBooks Online, Xero, Oracle NetSuite, Sage Intacct, FreshBooks, Wave, Zoho Books and Odoo. It normalizes contacts, invoices, quotes, payments, bills, expenses, accounts and tax rates, returns financial statement reports, and emits signed webhooks for events such as invoice payment status changes.
+
+**Areas:** Company · Accounting · Unified API · Invoicing · MCP · Financial Data · Integration · Software-as-a-Service
+
+## AccountingKit on APIs.io
+
+Everything profiled for AccountingKit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/accountingkit-dev/](https://apis.io/providers/accountingkit-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [AccountingKit Attachments API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-attachments-api/) — The Attachments API from AccountingKit, for attachments.
+- [AccountingKit Authentication API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-authentication-api/) — The Authentication API from AccountingKit, for authentication.
+- [AccountingKit Automations API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-automations-api/) — The Automations API from AccountingKit, for automations.
+- [AccountingKit Connections API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-connections-api/) — The Connections API from AccountingKit, for connections.
+- [AccountingKit Health API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-health-api/) — The Health API from AccountingKit, for health.
+- [AccountingKit MCP API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-mcp-api/) — The MCP API from AccountingKit, for mcp.
+- [AccountingKit Operations API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-operations-api/) — The Operations API from AccountingKit, for operations.
+- [AccountingKit Provider Actions API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-provider-actions-api/) — The Provider Actions API from AccountingKit, for provider actions.
+- [AccountingKit Reports API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-reports-api/) — The Reports API from AccountingKit, for reports.
+- [AccountingKit Resources API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-resources-api/) — The Resources API from AccountingKit, for resources.
+- [AccountingKit Webhooks API](https://apis.io/apis/accountingkit-dev/accountingkit-dev-webhooks-api/) — The Webhooks API from AccountingKit, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Accountingkit Dev Webhooks](https://apis.io/asyncapis/accountingkit-dev/accountingkit-dev-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AccountingKit Agentic Access](https://apis.io/agentic-access/accountingkit-dev/accountingkit-dev-agentic-access/)
+
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [AccountingResourceUpdateRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-accounting-resource-update-request/)
+- [AccountingResourceWriteRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-accounting-resource-write-request/)
+- [AllocateCreditNoteRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-allocate-credit-note-request/)
+- [ApiAccessResponse](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-api-access-response/)
+- [CashFlowResponse](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-cash-flow-response/)
+- [CreateApiConnectSessionRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-api-connect-session-request/)
+- [CreateAutomationRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-automation-request/)
+- [CreateConnectionSyncRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-connection-sync-request/)
+- [CreateMcpTokenRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-mcp-token-request/)
+- [CreateSandboxConnectionRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-sandbox-connection-request/)
+- [CreateWebhookEndpointRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-create-webhook-endpoint-request/)
+- [HealthResponse](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-health-response/)
+- [HoldedWrite](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-holded-write/)
+- [OdooWrite](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-odoo-write/)
+- [PaginatedEnvelope](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-paginated-envelope/)
+- [PennylaneWrite](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-pennylane-write/)
+- [ProfitAndLossResponse](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-profit-and-loss-response/)
+- [ProviderResourceSearchRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-provider-resource-search-request/)
+- [ReplayOperationRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-replay-operation-request/)
+- [RilletWebhookToken](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-rillet-webhook-token/)
+- [SandboxConnection](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-sandbox-connection/)
+- [SevdeskAuthorization](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-sevdesk-authorization/)
+- [SuccessEnvelope](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-success-envelope/)
+- [UploadAttachmentRequest](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-upload-attachment-request/)
+- [ZohoBooksWrite](https://apis.io/schemas/accountingkit-dev/accountingkit-dev-zoho-books-write/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Accountingkit Dev Context](https://apis.io/jsonld/accountingkit-dev/accountingkit-dev-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [AccountingKit Openapi Overlay](https://apis.io/overlays/accountingkit-dev/accountingkit-dev-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AccountingKit API Rules](https://apis.io/rules/accountingkit-dev/accountingkit-dev-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AccountingKit Authentication](https://apis.io/security/accountingkit-dev/accountingkit-dev-authentication/)
+- [AccountingKit Domain Security](https://apis.io/security/accountingkit-dev/accountingkit-dev-domain-security/)
+- [AccountingKit Trust Center](https://apis.io/security/accountingkit-dev/accountingkit-dev-trust-center/)
+- [AccountingKit Vulnerability Disclosure](https://apis.io/security/accountingkit-dev/accountingkit-dev-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [AccountingKit Scopes](https://apis.io/scopes/accountingkit-dev/accountingkit-dev-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AccountingKit Plans Pricing](https://apis.io/plans/accountingkit-dev/accountingkit-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [AccountingKit Rate Limits](https://apis.io/rate-limits/accountingkit-dev/accountingkit-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://accountingkit.dev/)
+- [Documentation](https://docs.accountingkit.dev/docs)
+- [Getting started](https://docs.accountingkit.dev/docs/quickstart)
+- [API reference](https://docs.accountingkit.dev/docs/api-reference)
+- [Pricing](https://accountingkit.dev/#pricing)
+- [Sign up](https://app.accountingkit.dev/auth/login)
+- [Support](https://accountingkit.dev/contact/)
+- [Blog](https://accountingkit.dev/guides/)
+- [Security](https://accountingkit.dev/security/)
+- [Terms of service](https://accountingkit.dev/terms/)
+- [Privacy policy](https://accountingkit.dev/privacy/)
+- [GitHub](https://github.com/accountingkit)
+
+## API Evangelist rating
+
+**Kin Score 73.8** — exemplar · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.0 |
+| Contract quality | 69.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 66.7 |
+| Access clarity | 65.5 |
+
+**Agent readiness 70.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 44.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accountingkit-dev/](https://apis.io/providers/accountingkit-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AccountingKit: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/accountingkit-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
